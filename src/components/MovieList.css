@@ -1,0 +1,60 @@
+.movies {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 58px;
+  margin-top: 20px;
+}
+
+.movie-card {
+  background: #1e1e1e;
+  padding: 10px;
+  border-radius: 20px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.movie-card:hover {
+  transform: scale(1.10);
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.buttons button {
+  margin: 5px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.buttons button:first-child {
+  background: red;
+  color: white;
+}
+
+.buttons button:last-child {
+  background: #333;
+  color: white;
+}
+
+.wishlist-btn {
+  background: #007bff;
+  padding: 6px 12px;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.wishlist-btn:hover {
+  background: #002c5a;
+}
+button.wishlist-btn {
+  background: #023f7c !important;
+}
+
+button.wishlist-btn:hover {
+  background: #008bd5 !important;
+}

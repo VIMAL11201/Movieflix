@@ -1,0 +1,63 @@
+.wishlist {
+  margin-top: 30px;
+  background: #1a1a1a;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.wishlist h2 {
+  margin-bottom: 10px;
+}
+
+.wishlist ul {
+  list-style: none;
+  padding: 0;
+}
+
+.wishlist li {
+  margin: 5px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 8px;
+  background: #2a2a2a;
+  border-radius: 5px;
+}
+
+.wishlist-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.watch-btn {
+  background-color: #e50914; /* Netflix red */
+  border: none;
+  padding: 5px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: background 0.3s ease;
+}
+
+.watch-btn:hover {
+  background-color: #b00610;
+}
+
+.delete-btn {
+  background-color: #ff4d4d;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+.delete-btn:hover {
+  background-color: #cc0000;
+}
